@@ -1,7 +1,11 @@
 {
-  "name": "splyt-drink",
+  "name": "abdulmannanbhatti936-lgtm-splyt-drink",
   "private": true,
   "version": "0.0.0",
+  "description": "Landing page for the SPYLT drink brand, customized and maintained by Abdul Mannan Bhatti.",
+  "author": "Abdul Mannan Bhatti <abdulmannanbhatti936@gmail.com>",
+  "homepage": "http://portfolio-two-black-48.vercel.app/",
+  "repository": "https://github.com/abdulmannanbhatti936-lgtm",
   "type": "module",
   "scripts": {
     "dev": "vite",

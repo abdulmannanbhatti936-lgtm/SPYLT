@@ -88,7 +88,7 @@ const HeroSection = () => {
         )}
         <div className="hero-content opacity-0">
           <div className="hero-title">
-            <h1>SPYLT Drinks</h1>
+            <h1>SPYLT Drinks by Abdul Mannan Bhatti</h1>
           </div>
           <div
             style={{
@@ -97,13 +97,13 @@ const HeroSection = () => {
             className="hero-text-scroll"
           >
             <div className="hero-subtitle">
-              <h1>Protein + Caffine </h1>
+              <h1>Protein + Caffeine</h1>
             </div>
           </div>
 
           <h2>
-            Live life to the fullest with SPYLT Shatter boredom and embrace your
-            inner kid with every deliciously smooth.
+            Live life to the fullest with SPYLT. Shatter boredom and embrace your
+            inner kid with every deliciously smooth sip.
           </h2>
 
           <div className="hero-button">

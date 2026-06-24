@@ -85,7 +85,7 @@ const FooterSection = () => {
         </div>
 
         <div className="relative z-10 py-5 px-5 md:px-10 flex flex-col md:flex-row justify-between items-center text-sm text-milk">
-          <p>© 2025 Spylt - All Rights Reserved</p>
+          <p>© 2025 Abdul Mannan Bhatti - All Rights Reserved</p>
           <div className="flex gap-5 mt-3 md:mt-0">
             <a href="/privacy" className="hover:underline">
               Privacy Policy

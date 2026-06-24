@@ -93,8 +93,8 @@ const MessageSection = () => {
             <div className="max-w-md px-10 flex-center overflow-hidden">
               <p>
                 Rev up your rebel spirit and feed the adventure of life with
-                SPYLT, where you’re one chug away from epic nostalgia and
-                fearless fun.
+                SPYLT, presented by Abdul Mannan Bhatti, where you’re one chug
+                away from epic nostalgia and fearless fun.
               </p>
             </div>
           </div>

@@ -1,35 +1,40 @@
-# SPYLT Drink Website
+# SPYLT Drink Landing Page
 
-A premium landing page for a drink brand. It uses smooth animations and a clean design.
+This project is a premium landing page for the SPYLT drink brand, customized and maintained by me, Abdul Mannan Bhatti. It showcases smooth animations, a responsive design, and modern web technologies for a polished marketing experience.
 
 ## Features
-- **Smooth Scrolling**: Uses GSAP for a nice scrolling experience.
-- **Cool Effects**: Content pops up as you scroll.
-- **Modern Tech**: Built with React 19 and TypeScript.
-- **Fast Styling**: Uses Tailwind CSS v4 for quick and clean design.
-- **Responsive**: Looks good on phones, tablets, and computers.
+- **Smooth Scrolling**: Powered by GSAP for an engaging scroll experience.
+- **Animated Content**: Elements animate into view as users explore the page.
+- **Modern Stack**: Built with React 19, TypeScript, Tailwind CSS, and Vite.
+- **Responsive Design**: Optimized for mobile, tablet, and desktop screens.
+- **Fast Build**: Lightweight and easy to deploy.
 
 ## Tech Stack
 - **React 19**
 - **TypeScript**
-- **GSAP** (Animations)
+- **GSAP**
 - **Tailwind CSS v4**
 - **Vite**
 
-## How to Run
+## Run Locally
 
-1. **Clone the project**
+1. **Clone the repository**
    ```bash
-   git clone https://github.com/1xcoder-1/spylt.git
+   git clone https://github.com/abdulmannanbhatti936-lgtm/spylt.git
    cd spylt
    ```
 
-2. **Install everything**
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Start the app**
+3. **Run the development server**
    ```bash
    npm run dev
    ```
+
+## Links
+- **Author:** Abdul Mannan Bhatti
+- **GitHub:** https://github.com/abdulmannanbhatti936-lgtm
+- **Live Demo:** http://portfolio-two-black-48.vercel.app/
